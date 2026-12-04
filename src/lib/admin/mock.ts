@@ -122,7 +122,7 @@ export function makeMock(): any {
   const settings = {
     company_name: "Shital Tours & Travels", phone: "+91 98250 00000", phone2: "", whatsapp: "+91 98250 00000",
     email: "info@shitaltravels.in", address: "Ahmedabad, Gujarat, India", map_link: "",
-    instagram: "#", facebook: "#", x: "#", linkedin: "#", show_rates: true, loader: true, notify_email: true, notify_whatsapp: false,
+    instagram: "https://www.instagram.com/shital_travels_ahmedabad/", facebook: "https://www.facebook.com/share/1JTRYqe6gk/", x: "#", linkedin: "#", show_rates: true, loader: true, notify_email: true, notify_whatsapp: false,
   };
 
   const pageNames = ["Home","About Us","Services","Packages","Tours","Events","Brochure","Vendors","Book a Vehicle","Our Fleet","Drive With Us","Careers","Contact"];
