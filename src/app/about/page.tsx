@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
+import { PhotoGallery } from "@/components/fleet/PhotoGallery";
 
 export const metadata: Metadata = pageMeta({
   title: "About Us — Shital Tours & Travels",
@@ -39,7 +40,7 @@ export default function AboutPage() {
               <Link className="btn" href="/book">Book a Vehicle &rarr;</Link>
             </div>
           </div>
-          <div className="tours-hero-ph" style={{ backgroundImage: "url(/images/about-team.jpg)" }} />
+          <div className="tours-hero-ph ab-hero-ph" style={{ backgroundImage: "url(/images/about-hero-team.jpg)" }} />
         </div>
       </section>
 
@@ -131,6 +132,14 @@ export default function AboutPage() {
             everyone travels together in one vehicle, making the journey more organised and comfortable.
           </p>
           <Link className="btn" href="/book">Plan Group Travel &rarr;</Link>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="wrap center">
+          <div className="eyebrow">Gallery</div>
+          <h2 className="sec-title">Our fleet &amp; team</h2>
+          <PhotoGallery />
         </div>
       </section>
     </>

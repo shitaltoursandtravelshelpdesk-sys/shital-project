@@ -12,15 +12,18 @@ export const metadata: Metadata = pageMeta({
 export default function CareersPage() {
   return (
     <>
-      <section className="sec soft cr-top">
-        <div className="wrap split">
+      <section className="tours-hero th-full br-hero cr-hero">
+        <div className="wrap tours-hero-in">
           <div>
             <div className="eyebrow">Careers</div>
-            <h2>Join our team of<br />professional drivers</h2>
+            <h1>Join our team of professional drivers</h1>
             <p>Shital Tours &amp; Travels is hiring experienced car and bus drivers in Ahmedabad. Drive hotel guests, airport transfers, local tours and outstation trips with a trusted travel company.</p>
-            <Link className="btn mt" style={{marginTop: "18px"}} href="/drive#dwForm">Apply Now &rarr;</Link>
+            <div className="th-chips">
+              <span>Car Drivers (LMV)</span><span>Bus Drivers (HMV)</span><span>Regular Salary</span>
+            </div>
+            <div className="btns"><Link className="btn" href="/drive#dwForm">Apply Now &rarr;</Link></div>
           </div>
-          <div className="img-card ph" style={{minHeight: "460px", backgroundSize: "cover", backgroundPosition: "center 12%", backgroundImage: "url(/images/driver.png),linear-gradient(135deg,#3d5a78,#9fb2c4)"}}></div>
+          <div className="tours-hero-ph" style={{ backgroundImage: "url(/images/careers-driver.jpg)" }} />
         </div>
       </section>
 

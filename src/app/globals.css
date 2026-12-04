@@ -1279,7 +1279,7 @@ section.svc-top .eyebrow,section.svc-top div.eyebrow{color:#fff!important}
 .pl-car{animation-duration:1s!important}.pl{transition:opacity .4s ease,visibility .4s!important}
 .pl-car{animation:plDrive2 1.4s linear infinite!important}
 .pl-car{animation:none!important;transform:translate3d(-240px,0,0)}.pl-car.pl-go{animation:plDrive2 1.4s cubic-bezier(.45,.05,.55,.95) forwards!important}
-.pl-car.pl-go{animation-duration:2.4s!important}
+.pl-car.pl-go{animation-duration:4s!important}
 .ev-hero .tours-hero-in > div:first-child{max-width:none!important}.ev-hero p{max-width:none!important;white-space:nowrap}@media (max-width:900px){.ev-hero p{white-space:normal}}
 .ev-hero{padding-top:28px!important;padding-bottom:36px!important;min-height:0!important}
 .ev-hero::before{display:none!important}
@@ -1334,3 +1334,36 @@ section.svc-top .eyebrow,section.svc-top div.eyebrow{color:#fff!important}
 .svc-top .it{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.28)!important;box-shadow:none!important}.svc-top .it h3,.svc-top .it p{color:#fff!important}
 @media (max-width:560px){.dv-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}.dv-img{height:110px!important}.dv-card > :not(.dv-img){margin-left:10px!important;margin-right:10px!important}.dv-card h3{font-size:14px!important;margin-top:10px!important}.dv-card p{font-size:11.5px!important;line-height:1.45}.dv-card > ul{margin-left:24px!important;font-size:11.5px!important;line-height:1.6!important;margin-bottom:12px!important}}
 @media (max-width:560px){.dv-card{display:flex;flex-direction:column}.dv-card > ul{margin:0 10px 12px 10px!important;padding-left:14px!important;list-style:disc}.dv-card > ul li{margin-bottom:2px}.dv-card p{margin-bottom:8px!important}.dv-card h3{line-height:1.25;margin-bottom:4px!important}.dv-img{height:120px!important;object-position:center}}
+.svc-top .svc5 .it{padding:6px 6px 8px!important}
+.ab-years{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:8px!important;max-width:1100px;margin:10px auto 22px!important}
+.ab-years span{padding:6px 14px!important;font-size:15px!important}
+.ab-extra{margin-left:60px!important}
+.scenic{background:url(/images/fleet/vellfire/1.jpg) center 60%/cover no-repeat!important;height:170px!important;border-radius:10px!important}
+.cr-hero .tours-hero-ph{background-position:center 32%!important}
+.vn-why{background:linear-gradient(90deg,#06618f 0%,#0582b3 45%,#06abdb 100%)!important}
+.vn-why .sec-title,.vn-why h2,.vn-why h3,.vn-why h4,.vn-why p,.vn-why b{color:#fff!important}
+.vn-why .eyebrow,.vn-why .wrap.center > .eyebrow{color:#fff!important;background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.35)!important}
+.vn-why .why-it{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.28)!important;box-shadow:none!important;background-image:none!important}
+.vn-why .why-it *{color:#fff!important}
+.vn-why .why-ic{background:#e3eef1!important}.vn-why .why-ic, .vn-why .why-ic *{color:#0a2f52!important}
+
+/* about hero: show the full team photo, no crop */
+.th-full .tours-hero-ph.ab-hero-ph{background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important}
+@media (min-width:1001px){.th-full.ab-hero{min-height:520px!important}}
+@media (min-width:1001px){.th-full.ab-hero .tours-hero-ph.ab-hero-ph{left:46%!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 7%)!important;mask-image:linear-gradient(90deg,transparent 0%,#000 7%)!important}.th-full.ab-hero .tours-hero-in > div:first-child{max-width:470px!important}}
+@media (min-width:1001px){.th-full.ab-hero{min-height:480px!important}.th-full.ab-hero .tours-hero-ph.ab-hero-ph{left:auto!important;right:0!important;width:auto!important;height:100%!important;aspect-ratio:1083/635!important;max-width:58%!important;background-size:cover!important;background-position:center!important}}
+@media (min-width:1001px){.th-full .tours-hero-ph.fl-hero-ph{left:46%!important;background-position:left center!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 6%)!important;mask-image:linear-gradient(90deg,transparent 0%,#000 6%)!important}}
+/* gallery pagination */
+.gpager{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:28px}
+.gpager button{min-width:40px;height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(12,107,134,.25);background:#fff;color:var(--navy-d);font-weight:600;cursor:pointer;transition:.2s}
+.gpager button:hover:not(:disabled){border-color:var(--navy-d)}
+.gpager button.on{background:var(--navy-d);color:#fff;border-color:var(--navy-d)}
+.gpager button:disabled{opacity:.4;cursor:default}
+/* events map: plane in the sea, gently flying */
+.guj-plane{opacity:.18;animation:gujPlane 4s ease-in-out infinite}
+@keyframes gujPlane{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+.ev-map{position:relative;overflow:hidden}
+.ev-plane{position:absolute;left:5%;top:34px;width:180px;height:auto;opacity:0;pointer-events:none;z-index:2;will-change:transform}
+.ev-map > .wrap{position:relative;z-index:1}
+@keyframes evPlane{0%,100%{transform:translate(0,0)}50%{transform:translate(8px,-8px)}}
+@media (max-width:900px){.ev-plane{width:120px;top:90px;opacity:.3}}

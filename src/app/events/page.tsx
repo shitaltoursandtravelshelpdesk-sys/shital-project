@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
+import { ScrollPlane } from "@/components/ScrollPlane";
 import { GujaratMap, GUJARAT_PLACES } from "@/components/GujaratMap";
 import { PinIcon } from "@/components/icons";
 
@@ -27,6 +28,7 @@ export default function EventsPage() {
     <>
 
       <section className="trav ev-map">
+        <ScrollPlane />
         <div className="wrap">
           <div className="ev-map-head">
             <div className="eyebrow">Event Transport</div>

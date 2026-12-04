@@ -35,4 +35,4 @@ export const FLEET: FleetVehicle[] = [
 export const photoSrc = (v: FleetVehicle, n: number) => `/images/fleet/${v.id}/${n + 1}.jpg`;
 
 /* Fleet line-up & team photos: public/images/fleet/gallery/1.jpg ... */
-export const GALLERY_COUNT = 24;
+export const GALLERY_COUNT = 70;

@@ -16,7 +16,7 @@ export function Preloader() {
     const anim = carRef.current?.getAnimations?.()[0];
     if (anim) anim.finished.then(done, done);
     else done();
-    const t = setTimeout(done, 5000); // fallback
+    const t = setTimeout(done, 6500); // fallback
     return () => clearTimeout(t);
   }, []);
 
@@ -32,7 +32,7 @@ export function Preloader() {
       <img className="pl-logo" src="/images/logo-round.jpg" alt="" />
       <div className="pl-road">
         <div ref={carRef} className="pl-car pl-go">
-          <img src="/images/loader-car-logo.png" alt="" />
+          <img src="/images/loader-car-real.png" alt="" />
         </div>
       </div>
     </div>
