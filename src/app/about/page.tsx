@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
+import { TeamSection } from "@/components/about/TeamSection";
 import { PhotoGallery } from "@/components/fleet/PhotoGallery";
 
 export const metadata: Metadata = pageMeta({
@@ -46,6 +47,12 @@ export default function AboutPage() {
 
       <section className="sec ab-sec">
         <div className="wrap ab-history">
+          <div className="ab-stats">
+            <div><b>2004</b><span>Established</span></div>
+            <div><b>12</b><span>National Tourism Awards</span></div>
+            <div><b>6</b><span>Service divisions</span></div>
+            <div><b>24/7</b><span>Cab with driver</span></div>
+          </div>
           <div>
             <div className="eyebrow">Our History</div>
             <h2 className="sec-title">Your trusted partner for car, bus &amp; commercial vehicle rental</h2>
@@ -65,14 +72,10 @@ export default function AboutPage() {
               deliver dependable travel solutions built on trust, safety and on-time service.
             </p>
           </div>
-          <div className="ab-stats">
-            <div><b>2004</b><span>Established</span></div>
-            <div><b>12</b><span>National Tourism Awards</span></div>
-            <div><b>6</b><span>Service divisions</span></div>
-            <div><b>24/7</b><span>Cab with driver</span></div>
-          </div>
         </div>
       </section>
+
+      <TeamSection />
 
       <section className="sec ab-awards">
         <div className="wrap center">

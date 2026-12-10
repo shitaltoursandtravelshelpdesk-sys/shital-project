@@ -58,6 +58,8 @@ export default function VendorPage() {
               ["ITC Narmada", "/images/hotels/itc-narmada.png"],
               ["Fortune Landmark", "/images/hotels/fortune-landmark.png"],
               ["Crowne Plaza", "/images/hotels/crowne-plaza.png"],
+              ["The Leela Gandhinagar", "/images/luxury-hotel.jpg"],
+              ["Novotel Ahmedabad", "/images/hotel-lobby.png"],
             ].map(([name, img]) => (
               <div key={name} className="th-ph" style={{ backgroundImage: `url(${img})` }}>
                 <span>{name}</span>

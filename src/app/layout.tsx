@@ -59,7 +59,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Preloader />
             <Header />
           </SiteOnly>
-          {children}
+          <div className="tc">{children}</div>
           <SiteOnly>
             <Footer />
             <MobileBar />

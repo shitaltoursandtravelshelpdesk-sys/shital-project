@@ -46,7 +46,7 @@ export default function BrochurePage() {
               <h3>Contact</h3>
               <ul>
                 <li>98981 09882 / 95125 23663</li>
-                <li>info@shitaltravels.com</li>
+                <li className="biz-val">info@shitaltravels.com</li>
                 <li>407, 4th Floor, Sahajanand Shopping Centre, Shahibaug, Ahmedabad 380004</li>
               </ul>
             </div>

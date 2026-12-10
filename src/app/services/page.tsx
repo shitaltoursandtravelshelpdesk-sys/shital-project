@@ -66,7 +66,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="sec">
+      <section className="sec svc-steps">
         <div className="wrap center">
           <div className="eyebrow">How Booking Works</div>
           <h2 className="sec-title">Get on the road in three simple steps</h2>

@@ -17,17 +17,17 @@ export default function ContactPage() {
       <section className="ct-hero">
         <div className="wrap">
           <div className="eyebrow">Contact Us</div>
-          <h1>We&apos;re here to help<br />with your travel plans</h1>
-          <p>Call, WhatsApp or send us a message. Our team will get back to you as soon as possible.</p>
+          <h1>We&apos;re Here To Help<br />With Your Travel Plans</h1>
+          <p>Call, WhatsApp Or Send Us A Message. Our Team Will Get Back To You As Soon As Possible.</p>
           <div className="ct-btns">
-            <a className="btn" href="#ctForm">Send an Enquiry &rarr;</a>
+            <a className="btn" href="#ctForm">Send An Enquiry &rarr;</a>
             <a className="btn ghost" id="ctCall" href={bizHref("phone")}>Call Us Now</a>
           </div>
         </div>
       </section>
 
       <div className="wrap" style={{ maxWidth: "1000px" }}>
-        <section style={{ padding: "26px 0 10px" }}>
+        <section style={{ padding: "0" }}>
           <div className="crow ct-cards">
             <BizItem type="phone"><div className="ic solid"><PhoneIcon /></div><div><b>Phone</b><BizText type="phone" /></div></BizItem>
             <BizItem type="whatsapp"><div className="ic solid"><ChatIcon /></div><div><b>WhatsApp</b><BizText type="whatsapp" /></div></BizItem>

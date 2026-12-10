@@ -18,24 +18,21 @@ export default function DrivePage() {
           <div className="eyebrow">Careers &middot; Driver Roles</div>
           <h1>Drive With Us</h1>
           <p style={{ color: "var(--muted)" }}>Apply for a driver role with Shital Tours &amp; Travels.</p>
-          <div className="dw-box">
-          <div className="dw-h">What you will do</div>
-          <ul className="dots">
-            <li>Guest pickup from airports, railway stations, hotels and other locations.</li>
-            <li>Meet and assist foreign guests.</li>
-            <li>Local sightseeing tours and outstation trips.</li>
-            <li>Maintain vehicle condition and ensure a safe and comfortable journey for our guests.</li>
-          </ul>
-          </div>
-          <div className="dw-box">
-          <div className="dw-h">What to bring</div>
-          <ul className="dots">
-            <li>Valid driving licence (LMV/HMV as applicable).</li>
-            <li>Relevant driving experience (particularly for local and tourist routes).</li>
-            <li>Ability to communicate in English/Hindi or a local Indian language.</li>
-            <li>Good communication skills, a friendly attitude and a professional appearance.</li>
-          </ul>
-          </div>
+          <table className="dw-table">
+            <thead>
+              <tr><th>What you will do</th><th>What to bring</th></tr>
+            </thead>
+            <tbody>
+              {[
+                ["Guest pickup from airports, railway stations, hotels and other locations.", "Valid driving licence (LMV/HMV as applicable)."],
+                ["Meet and assist foreign guests.", "Relevant driving experience (particularly for local and tourist routes)."],
+                ["Local sightseeing tours and outstation trips.", "Ability to communicate in English/Hindi or a local Indian language."],
+                ["Maintain vehicle condition and ensure a safe and comfortable journey for our guests.", "Good communication skills, a friendly attitude and a professional appearance."],
+              ].map(([doIt, bring]) => (
+                <tr key={doIt}><td>{doIt}</td><td>{bring}</td></tr>
+              ))}
+            </tbody>
+          </table>
         </div>
         <div className="dw-img ph" />
       </section>

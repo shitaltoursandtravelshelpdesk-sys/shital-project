@@ -6,14 +6,14 @@ import { bizHref, isExternal } from "@/lib/links";
 
 /** Plain business value (replaces <span data-biz="..."></span>) */
 export function BizText({ type }: { type: BizKey }) {
-  return <span>{BIZ[type]}</span>;
+  return <span className="biz-val">{BIZ[type]}</span>;
 }
 
 /** Clickable link: tel:, wa.me, mailto:, Google Maps */
 export function BizLink({ type, children }: { type: BizKey; children?: ReactNode }) {
   const ext = isExternal(type);
   return (
-    <a href={bizHref(type)} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>
+    <a className="biz-val" href={bizHref(type)} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>
       {children ?? BIZ[type]}
     </a>
   );
