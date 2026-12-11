@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Shital Driver",
+    "slug": "shital-driver-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "web": { "favicon": "./assets/logo.png" },
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.shitaltours.driver"
+    },
+    "android": {
+      "package": "com.shitaltours.driver",
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_ANDROID_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    }
+  }
+}
